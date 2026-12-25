@@ -1,0 +1,1 @@
+import{t}from"./motion.CU51kSOB.js";var e=document.querySelector(`[data-contact-form]`),n=document.querySelector(`[data-contact-success]`);e?.addEventListener(`submit`,r=>{r.preventDefault(),e.reportValidity()&&(e.hidden=!0,n&&(n.classList.add(`is-visible`),t([n],{stagger:0,duration:380,distance:10}),n.scrollIntoView({behavior:`smooth`,block:`center`})))});
