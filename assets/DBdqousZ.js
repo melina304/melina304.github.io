@@ -1,4 +1,4 @@
-import{t}from"./site.Cb24dS8A.js";var e=document.querySelector(`[data-email-dialog]`),n=document.querySelector(`[data-email-gmail]`),r=document.querySelector(`[data-email-mailto]`),i=document.querySelector(`[data-email-subject]`),a=document.querySelector(`[data-email-body]`),o=document.querySelector(`[data-email-status]`),s=document.querySelector(`[data-copy-email]`),c=document.querySelector(`[data-copy-message]`),l=document.querySelectorAll(`[data-email-dialog-close]`),u=`Lamaran — Tris Agro`,d=``,f,p=`Kepada Tim Rekrutmen Tris Agro,
+import{t}from"./Cb24dS8A.js";var e=document.querySelector(`[data-email-dialog]`),n=document.querySelector(`[data-email-gmail]`),r=document.querySelector(`[data-email-mailto]`),i=document.querySelector(`[data-email-subject]`),a=document.querySelector(`[data-email-body]`),o=document.querySelector(`[data-email-status]`),s=document.querySelector(`[data-copy-email]`),c=document.querySelector(`[data-copy-message]`),l=document.querySelectorAll(`[data-email-dialog-close]`),u=`Lamaran — Tris Agro`,d=``,f,p=`Kepada Tim Rekrutmen Tris Agro,
 
 Saya ingin melamar posisi yang tersedia di Tris Agro.
 
